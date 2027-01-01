@@ -1,0 +1,24 @@
+{
+  "name": "finances",
+  "version": "1.0.0",
+  "description": "Personal finance tracker that stores data in a local Excel file",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "local.finances.app",
+    "files": [
+      "*.html",
+      "*.js",
+      "*.css",
+      "lib/**"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  }
+}
