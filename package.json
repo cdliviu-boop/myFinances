@@ -1,6 +1,6 @@
 {
-  "name": "finances",
-  "version": "1.0.0",
+  "name": "the-accountant",
+  "version": "1.0.1",
   "description": "Personal finance tracker that stores data in a local Excel file",
   "main": "main.js",
   "license": "MIT",
@@ -9,6 +9,7 @@
     "dist": "electron-builder"
   },
   "build": {
+    "productName": "The Accountant",
     "appId": "local.finances.app",
     "files": [
       "*.html",
