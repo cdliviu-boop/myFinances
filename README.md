@@ -1,4 +1,4 @@
-# Finances
+# The Accountant
 Personal finance tracker. All data stays in a local Excel file, one sheet per year.
 
 ## Run
