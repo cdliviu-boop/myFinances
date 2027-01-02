@@ -1,11 +1,50 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Accountant</title>
-<link rel="stylesheet" href="styles.css"><script src="theme.js"></script></head><body>
-<aside><strong>The Accountant</strong><nav id="nav"></nav>
-<div class="files"><button id="xopen">Open Excel file</button><button id="xnew">New Excel file</button><small id="st" role="status"></small><input type="file" id="xfile" accept=".xlsx" hidden></div></aside>
-<div><div class="bar"><h1 id="title"></h1><div class="row"><select id="year" aria-label="Year"></select><button id="addy">Add next year</button><label class="theme" title="Light or dark mode"><input type="checkbox" id="theme" role="switch" aria-label="Dark mode"></label></div></div>
-<main id="app"></main></div>
-<script src="lib/exceljs.min.js"></script>
-<script src="config.js"></script>
-<script src="app.js"></script></body></html>
-<script src="remember.js"></script>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Accountant</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pill.css">
+
+  <script src="theme.js"></script>
+</head>
+<body>
+
+  <aside>
+    <strong>The Accountant</strong>
+    <nav id="nav"></nav>
+
+    <div class="files">
+      <button id="xopen">Open Excel file</button>
+      <button id="xnew">New Excel file</button>
+      <small id="st" role="status"></small>
+      <input type="file" id="xfile" accept=".xlsx" hidden>
+    </div>
+  </aside>
+
+  <div>
+    <div class="bar">
+      <h1 id="title"></h1>
+
+      <div class="row">
+        <select id="year" aria-label="Year"></select>
+        <button id="addy">Add next year</button>
+
+        <label class="theme" title="Light or dark mode">
+          <input type="checkbox" id="theme" role="switch" aria-label="Dark mode">
+        </label>
+      </div>
+    </div>
+
+    <main id="app"></main>
+  </div>
+
+  <script src="lib/exceljs.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="remember.js"></script>
+
+</body>
+</html>
